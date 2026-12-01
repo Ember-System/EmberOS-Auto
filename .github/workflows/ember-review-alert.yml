@@ -1,0 +1,72 @@
+# Owner-approved GitHub notification bot for Ember Studio Car.
+# Install on the BASE REPOSITORY default branch through an owner-reviewed PR.
+# Do not checkout or run code from submitted PRs in this privileged workflow.
+name: Ember Depot - notify owner of pending reviews
+
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: write
+
+jobs:
+  notify-ember-owner:
+    if: github.event.pull_request.base.ref == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Send GitHub review notification
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          EMBER_REVIEW_OWNER: ${{ vars.EMBER_REVIEW_GITHUB_USER }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          REVIEW_PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request, urllib.error
+          owner = os.environ.get('EMBER_REVIEW_OWNER','').strip()
+          repo = os.environ.get('GITHUB_REPOSITORY','')
+          token = os.environ.get('GITHUB_TOKEN','')
+          number = os.environ.get('REVIEW_PR_NUMBER','')
+          if not re.fullmatch(r'[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?', owner):
+              print('Missing or invalid EMBER_REVIEW_GITHUB_USER variable; no notification sent')
+              raise SystemExit(0)
+          if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+',repo) or not number.isdecimal():
+              raise SystemExit('Invalid GitHub event metadata')
+          if not token:
+              raise SystemExit('GitHub Actions token not provided')
+          api = 'https://api.github.com/repos/' + repo
+          headers = {'Accept':'application/vnd.github+json',
+                     'Authorization':'Bearer '+token,
+                     'X-GitHub-Api-Version':'2022-11-28',
+                     'User-Agent':'ember-studio-review-alert'}
+          def request(endpoint, data=None):
+              raw = None if data is None else json.dumps(data).encode('utf-8')
+              req=urllib.request.Request(api+endpoint,headers=headers,data=raw,
+                                         method='GET' if raw is None else 'POST')
+              with urllib.request.urlopen(req,timeout=20) as response:
+                  return json.loads(response.read())
+          # Never download, checkout, deserialize, or execute the submitted app.
+          # Only a PR which ADDS exactly one signed ZIP in the review queue
+          # receives a notification. Other PRs remain unaffected.
+          changes = request('/pulls/'+number+'/files?per_page=100')
+          allowed = r'submissions/[a-z][a-z0-9-]{2,47}/[A-Za-z0-9_.-]+/submission\.emberreview\.zip'
+          if len(changes)!=1 or changes[0].get('status')!='added' or not re.fullmatch(allowed,changes[0].get('filename','')):
+              print('Not a review-only Ember Studio submission PR; ignoring')
+              raise SystemExit(0)
+          marker='<!-- ember-studio-owner-alert-v1 -->'
+          comments=request('/issues/'+number+'/comments?per_page=100')
+          if any(marker in comment.get('body','') for comment in comments):
+              print('Review notification was already posted')
+              raise SystemExit(0)
+          body = (f'@{owner} — Ember Studio has a signed app submission **awaiting your review**.\n\n'
+                  f'Review: https://github.com/{repo}/pull/{number}\n\n'
+                  '**Not approved and not published.** Open Ember Studio → REVIEW to inspect the '
+                  'developer signature, app permissions and exact package checksum. '
+                  'Only your separately signed owner approval can authorize a release.\n\n'+marker)
+          request('/issues/'+number+'/comments',{'body':body})
+          print('Posted GitHub @mention notification on pending review PR '+number)
+          PY
