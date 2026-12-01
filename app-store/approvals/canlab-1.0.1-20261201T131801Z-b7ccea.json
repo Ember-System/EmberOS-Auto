@@ -1,0 +1,12 @@
+{
+  "authority": "Ember Systems owner (publisher root verified)",
+  "creator_id": "ember-official",
+  "decision": "approve",
+  "developer_fingerprint": "8c51df790ae665f5cf6c54c68d8b1c6ca8224f69c641bc6bc00446edc2daf70d",
+  "package_sha256": "a1c7a11b7c3bee5f8d420f9a1fb1c5b1866c3386dcdcaa69c1c1ed064288baf3",
+  "review_note": "CAN Lab 1.0.1 — developer signature verified. Approved for release preparation, pending CM5 compatibility testing.",
+  "reviewed_at": "2026-12-01T15:08:34.307224+00:00",
+  "schema": 1,
+  "submission_id": "canlab-1.0.1-20261201T131801Z-b7ccea",
+  "target": "emberos-car"
+}

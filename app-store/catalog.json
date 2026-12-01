@@ -1,17 +1,16 @@
-
 {
   "schema": 1,
   "apps": [
     {
       "id": "ember-can-lab",
       "name": "Ember CAN Lab",
-      "description": "CAN signal decoding, graphing, discovery and vehicle mapping.",
+      "description": "Read, decode, graph and review CAN traffic.",
       "category": "Utilities",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "min_os_version": "1.21.0",
-      "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/app-store/Ember-CAN-Lab-1.0.0.emberapp",
-      "sha256": "b43215d60f7493b3a6c212f9516c98566fd1765e7bd4c09b57aa479fc557cf12",
-      "size": 3242524
+      "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/app-store/canlab-1.0.1.emberapp",
+      "sha256": "a1c7a11b7c3bee5f8d420f9a1fb1c5b1866c3386dcdcaa69c1c1ed064288baf3",
+      "size": 3242523
     }
   ]
 }
