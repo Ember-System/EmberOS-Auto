@@ -43,17 +43,21 @@ jobs:
                      'Authorization':'Bearer '+token,
                      'X-GitHub-Api-Version':'2022-11-28',
                      'User-Agent':'ember-studio-review-alert'}
-          def request(endpoint, data=None):
+                    def request(endpoint, data=None):
               raw = None if data is None else json.dumps(data).encode('utf-8')
-              req=urllib.request.Request(api+endpoint,headers=headers,data=raw,
-                                         method='GET' if raw is None else 'POST')
-          try:
-              with urllib.request.urlopen(req, timeout=20) as response:
-              return json.loads(response.read())
-          except urllib.error.HTTPError as err:
-              print("GitHub API error:", err.code)
-              print(err.read().decode("utf-8", errors="replace"))
-              raise
+              req = urllib.request.Request(
+                  api + endpoint,
+                  headers=headers,
+                  data=raw,
+                  method='GET' if raw is None else 'POST'
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as response:
+                      return json.loads(response.read())
+              except urllib.error.HTTPError as err:
+                  print("GitHub API error:", err.code)
+                  print(err.read().decode("utf-8", errors="replace"))
+                  raise
           # Never download, checkout, deserialize, or execute the submitted app.
           # Only a PR which ADDS exactly one signed ZIP in the review queue
           # receives a notification. Other PRs remain unaffected.
