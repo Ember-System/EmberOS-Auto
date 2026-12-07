@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "1.21.1",
+  "version": "1.22.0",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "EmberOS Auto 1.21.1 touchscreen hotfix: fixes Linux evdev multi-touch BTN_TOUCH fallback, Type B tracking ID, single-touch/older Type A reports, release/drag and SYN_DROPPED recovery; adds read-only --touch-diagnostics. Retains native CAN Lab integration, signed Ember Depot, Maps, Climate, Music, EmberLink, Settings and preserved NVMe data. Hardware touchscreen verification still required.",
-  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.21.1/EmberOS-Auto-1.21.1-CM5.zip",
-  "sha256": "94f4aad763f3ccd9eee90412823ca4b1ab3cd0524ed0e080282e825a092ec320",
-  "size": 3423179
+  "notes": "EmberOS Auto 1.22.0 usability release candidate: full-screen Home launcher with configurable five-app quick bar, Home page swipes, long-press edit/drag/edge-create up to eight app pages, dedicated Ember flame Home control, map/music dashboard on far right; removes Edit Home/Back Home/Previous/Next navigation buttons from launcher, library, Depot and installed tools. Adds swipe pagination for All Apps, Depot, dock editor, converter tools, and music track swipes. Retains 1.21.1 touchscreen event handling, signed Depot native CAN Lab compatibility, Maps/Climate/Music/EmberLink/Settings, touch keyboard, NVMe-safe runtime-only updater. Requires real CM5 smoke test before public merge.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.22.0/EmberOS-Auto-1.22.0-CM5.zip",
+  "sha256": "2117f3e9eb919a0bac57d3b6ed92a7f8115e382a2342c69c7cb9c6f5fa624671",
+  "size": 3430553
 }
