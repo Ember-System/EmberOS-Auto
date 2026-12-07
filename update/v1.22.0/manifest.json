@@ -4,8 +4,8 @@
   "version": "1.22.0",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "EmberOS Auto 1.22.0 usability release candidate: full-screen Home launcher with configurable five-app quick bar, Home page swipes, long-press edit/drag/edge-create up to eight app pages, dedicated Ember flame Home control, map/music dashboard on far right; removes Edit Home/Back Home/Previous/Next navigation buttons from launcher, library, Depot and installed tools. Adds swipe pagination for All Apps, Depot, dock editor, converter tools, and music track swipes. Retains 1.21.1 touchscreen event handling, signed Depot native CAN Lab compatibility, Maps/Climate/Music/EmberLink/Settings, touch keyboard, NVMe-safe runtime-only updater. Requires real CM5 smoke test before public merge.",
+  "notes": "EmberOS Auto 1.22.0 premium nine-screen UI from supplied reference: warm black/glass panels, amber-accented startup, map/music split Home far-left, navigation, audio/media, Phone Link, vehicle dashboard, EmberAI placeholder, Settings and Apps launcher. Five movable dock shortcuts (left/right/top/bottom), Ember flame Home, long-press editing, swipe Home pages, touch keyboard, 190ms eased slide transitions, real fit/fill/stretch framebuffer scaling, brightness and safe margins. Preserves signed Ember Depot, native CAN Lab 1.0.1 compatibility, existing Maps/Climate/Music data and NVMe runtime-only update. Phone mirroring, AI responses, live GPS routing and vehicle CAN telemetry require configured backends; no live readings fabricated. Physical CM5 bench verification required before publication.",
   "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.22.0/EmberOS-Auto-1.22.0-CM5.zip",
-  "sha256": "2117f3e9eb919a0bac57d3b6ed92a7f8115e382a2342c69c7cb9c6f5fa624671",
-  "size": 3430553
+  "sha256": "20daa04b1de8c1c810e834bf886274a8675c91ab37fb4c2e2def7c44d12a8200",
+  "size": 4224169
 }
