@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "1.25.3",
+  "version": "1.25.4",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "EmberOS 1.25.3: explicit iPhone support repair clears blocking Avahi masks and verifies discovery; failed service diagnostics open before successful installation output, and audio failures report their current service state and journal. Full-screen mirroring retains the usable Ember dock. See the test report for verified checks and device-testing limits.",
-  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.25.3/EmberOS-Auto-1.25.3-CM5.zip",
-  "sha256": "88e921fe6baff95227d25f7f40bfaa8368ebc92771645d39b1b89b00749146c6",
-  "size": 7076262
+  "notes": "EmberOS 1.25.4: phone-audio startup repair following the confirmed audio companion execute-permission failure. Run Phone audio > Repair audio after installing the runtime. See the release notes and test report for implementation details and device-testing limits.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.25.4/EmberOS-Auto-1.25.4-CM5.zip",
+  "sha256": "deb3348b6b8b289e48d7c476d81fb54d27620de6f6c4701e8f3dacaea4eb5e7e",
+  "size": 7079578
 }
