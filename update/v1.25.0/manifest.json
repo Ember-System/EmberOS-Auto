@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "1.25.0",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "EmberOS 1.25: EmberLink USB and wireless screen sharing for Android and iPhone. Android touch controls and optional phone audio; iPhone AirPlay with PIN and USB Personal Hotspot transport. In-app phone support setup and an optional local phone network in Settings > Wi-Fi. Preserves the 1.24 interface, gestures, four-edge dock and signed updates. Software and native decoder checks passed; physical CM5/phone validation remains required.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.25.0/EmberOS-Auto-1.25.0-CM5.zip",
+  "sha256": "6e91b79e62b17ff21dcf7ce9fe4d0ed65f359aec41cd1f625c7fb8eb78e0dae4",
+  "size": 6966283
+}
