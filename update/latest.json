@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "1.25.2",
+  "version": "1.25.3",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "EmberOS 1.25.2: repairs the dedicated PipeWire/D-Bus session and audio-client connection settings, strengthens iPhone discovery recovery, and replaces repeated setup-error pages with a concise summary plus technical output. Full-screen mirroring keeps the Ember dock usable. See the test report for verified checks and device-testing limits.",
-  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.25.2/EmberOS-Auto-1.25.2-CM5.zip",
-  "sha256": "854fabaa1e760a1460b3fd439213d080a3243a40d2229e7e998bb26816382234",
-  "size": 7062601
+  "notes": "EmberOS 1.25.3: explicit iPhone support repair clears blocking Avahi masks and verifies discovery; failed service diagnostics open before successful installation output, and audio failures report their current service state and journal. Full-screen mirroring retains the usable Ember dock. See the test report for verified checks and device-testing limits.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.25.3/EmberOS-Auto-1.25.3-CM5.zip",
+  "sha256": "88e921fe6baff95227d25f7f40bfaa8368ebc92771645d39b1b89b00749146c6",
+  "size": 7076262
 }
