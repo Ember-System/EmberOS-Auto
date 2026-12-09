@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "1.27.0",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "EmberOS 1.27.0: repairs the iPhone PIN-to-mirroring verification handoff, upgrades the receiver to patch 4, and shows separate pairing/setup/video progress. Includes the existing Bluetooth discovery fixes. See PHONE-SETUP and TEST-REPORT.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.27.0/EmberOS-Auto-1.27.0-CM5.zip",
+  "sha256": "03cd24169e8e886291e073ee43b586aaa43c5acea96432fc9bf8fa910c1df6b2",
+  "size": 7191884
+}
