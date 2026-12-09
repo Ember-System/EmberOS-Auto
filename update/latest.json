@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "1.25.5",
+  "version": "1.25.6",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "EmberOS 1.25.5: in-app iPhone USB detection and Trust retry, plus accessible keyboard underscore and symbols. Start the USB connection in EmberLink, then approve Trust on the phone if requested. See PHONE-SETUP and TEST-REPORT for instructions and verification limits.",
-  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.25.5/EmberOS-Auto-1.25.5-CM5.zip",
-  "sha256": "4136cc86470da3a69df5e54679116620e26b6cb3cbf261b75a708a7ccd446569",
-  "size": 7093913
+  "notes": "EmberOS 1.25.6: bounded iPhone USB discovery and in-app USB diagnostics. Connect the iPhone in EmberLink and follow the on-screen USB status. The keyboard, Trust and full-screen improvements remain included. See PHONE-SETUP and TEST-REPORT for details and verification limits.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.25.6/EmberOS-Auto-1.25.6-CM5.zip",
+  "sha256": "acb17cd3573d8994d110664f3a43a90f934b476696d025981e580f345d82c9fc",
+  "size": 7123802
 }
