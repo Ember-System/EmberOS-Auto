@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "1.25.9",
+  "version": "1.25.10",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "EmberOS 1.25.9: fixes the iPhone AirPlay password rejection, updates the old receiver during Connect, and adds selected-phone Bluetooth music controls in Ember. See PHONE-SETUP and TEST-REPORT for setup and validation limits.",
-  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.25.9/EmberOS-Auto-1.25.9-CM5.zip",
-  "sha256": "445c4f5a84bc2a28c9efe0c1a48658b4f75a032b1d0890e21c8053c042e63a7c",
-  "size": 7168119
+  "notes": "EmberOS 1.25.10: repairs iPhone video lifecycle/decryption and Bluetooth discovery timeouts, with connection details and bounded first-picture startup. See PHONE-SETUP and TEST-REPORT for setup and validation limits.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.25.10/EmberOS-Auto-1.25.10-CM5.zip",
+  "sha256": "de44520a5d16f7e8fa9e21f6ecb98473c8c4e65b077cea0f4589115b395b8494",
+  "size": 7189671
 }
