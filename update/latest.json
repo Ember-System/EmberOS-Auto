@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "EmberOS 2.0.0: integrates phone projection, media sources, audio/DSP, cameras, display/touch, radio and vehicle-data controllers into Ember. Optional pinned LIVI 10.7.0 support needs Debian 13 ARM64; iPhone CarPlay needs MFi hardware. See FEATURES, PHONE-SETUP and TEST-REPORT.",
-  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.0.0/EmberOS-Auto-2.0.0-CM5.zip",
-  "sha256": "7583a33a957ba6dc74866b8bec18f3634f7124c7b4385999f1a08376ec716ccf",
-  "size": 18607223
+  "notes": "EmberOS 2.1.0: Ember branding, automatic USB device discovery and music-drive playback, independent phone audio and optional phone-library browsing, separate CarPlay and Android Auto entry points. Existing installed phone support receives the bundled Ember interface update.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.1.0/EmberOS-Auto-2.1.0-CM5.zip",
+  "sha256": "17b1064a61c0e869b34e71d95efc485ffa1dda5fefa1e225bb0f0533e7c801ab",
+  "size": 18740203
 }
