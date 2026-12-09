@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "1.29.0",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "EmberOS 1.29.0: corrects AirPlay control request framing, supplies receiver display capabilities, supports combined setup/info replies, and shows setup-write progress. Upgrades the receiver to patch 6. See PHONE-SETUP and TEST-REPORT.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.29.0/EmberOS-Auto-1.29.0-CM5.zip",
+  "sha256": "c1709780398d30f872782f67be5e535ab83f722ebf4d4a7fcf507fd7b4918985",
+  "size": 7206453
+}
