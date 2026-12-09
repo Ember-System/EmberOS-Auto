@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "1.25.7",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "EmberOS 1.25.7: corrects false root-hub inventory uncertainty and adds observed host/device and filtered kernel evidence to USB details. Tap Connect iPhone, then USB details if offered or Retry USB for a fresh attempt. See the release notes and TEST-REPORT for physical-device limits.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.25.7/EmberOS-Auto-1.25.7-CM5.zip",
+  "sha256": "7e852c9a841d2d7334075322f9e79252ec165ac85af59811f9e4e7008ac28f55",
+  "size": 7138621
+}
