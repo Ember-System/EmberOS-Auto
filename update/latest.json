@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "1.25.7",
+  "version": "1.25.9",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "EmberOS 1.25.7: corrects false root-hub inventory uncertainty and adds observed host/device and filtered kernel evidence to USB details. Tap Connect iPhone, then USB details if offered or Retry USB for a fresh attempt. See the release notes and TEST-REPORT for physical-device limits.",
-  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.25.7/EmberOS-Auto-1.25.7-CM5.zip",
-  "sha256": "7e852c9a841d2d7334075322f9e79252ec165ac85af59811f9e4e7008ac28f55",
-  "size": 7138621
+  "notes": "EmberOS 1.25.9: fixes the iPhone AirPlay password rejection, updates the old receiver during Connect, and adds selected-phone Bluetooth music controls in Ember. See PHONE-SETUP and TEST-REPORT for setup and validation limits.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v1.25.9/EmberOS-Auto-1.25.9-CM5.zip",
+  "sha256": "445c4f5a84bc2a28c9efe0c1a48658b4f75a032b1d0890e21c8053c042e63a7c",
+  "size": 7168119
 }
