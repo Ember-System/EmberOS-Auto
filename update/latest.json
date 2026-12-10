@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "2.3.1",
+  "version": "2.3.2",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "EmberOS 2.3.1 adds direct USB music reading for MTP players, internal and microSD discovery, automatic retries and library recovery. Existing music services can need internet at first start. CM5 bench build.",
-  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.3.1/EmberOS-Auto-2.3.1-CM5.zip",
-  "sha256": "52d24e22fa1b386512dfa1618a4a8bbb33cd6c00f8795b626b4089a7dca149aa",
-  "size": 24871585
+  "notes": "Music now puts Now Playing, Library, Queue and Sources in the dock. The extra row of tabs is gone. Tap the Ember logo to return Home with your regular shortcuts.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.3.2/EmberOS-Auto-2.3.2-CM5.zip",
+  "sha256": "3a19a60e43b1737e51355ebbdca2f2c841bf7c5fa7840799bcadf4696e3805e0",
+  "size": 24876354
 }
