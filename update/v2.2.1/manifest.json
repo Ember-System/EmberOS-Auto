@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "2.2.1",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "EmberOS 2.2.1: read-only USB file-transfer music support for FiiO/Android MTP players, exact-device detection, on-demand track transfer and native library/playback controls; independent USB-support setup and clearer unavailable-library states. Apple Music subscription USB integration remains separate and unfinished.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.2.1/EmberOS-Auto-2.2.1-CM5.zip",
+  "sha256": "86d9c675ae997e9da28fa5e672cec224fb74f4443655df1e82d436fc1c1da0cb",
+  "size": 18088363
+}
