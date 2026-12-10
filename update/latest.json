@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "EmberOS 2.3.0 CM5: native music library, playlists, MPD playback and DAC selection, Car DSP, GPS and device settings. First startup needs internet for missing system packages. Hardware testing pending. No new iPhone subscription library or MTP driver.",
-  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.3.0/EmberOS-Auto-2.3.0-CM5.zip",
-  "sha256": "a3daad4dc7577bc3e90b50e266472dc66622d477b03075fd51e618e76c8816a0",
-  "size": 24823683
+  "notes": "EmberOS 2.3.1 adds direct USB music reading for MTP players, internal and microSD discovery, automatic retries and library recovery. Existing music services can need internet at first start. CM5 bench build.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.3.1/EmberOS-Auto-2.3.1-CM5.zip",
+  "sha256": "52d24e22fa1b386512dfa1618a4a8bbb33cd6c00f8795b626b4089a7dca149aa",
+  "size": 24871585
 }
