@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "EmberOS 2.1.0: Ember branding, automatic USB device discovery and music-drive playback, independent phone audio and optional phone-library browsing, separate CarPlay and Android Auto entry points. Existing installed phone support receives the bundled Ember interface update.",
-  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.1.0/EmberOS-Auto-2.1.0-CM5.zip",
-  "sha256": "17b1064a61c0e869b34e71d95efc485ffa1dda5fefa1e225bb0f0533e7c801ab",
-  "size": 18740203
+  "notes": "EmberOS 2.2.0: native tagged music library and artwork, continuous playback, seek, independent editable queue, playlists, favorites and paused resume; local/USB 10-band EQ and balance; clearer USB, Bluetooth, AirPlay and projection sources; Bluetooth library/search/control improvements; recent destinations, GPS status and signal-loss handling; charcoal Ember interface.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.2.0/EmberOS-Auto-2.2.0-CM5.zip",
+  "sha256": "1ddc9abf72d6e50a2ebbdf5ee022c33eaa7f57c4a9c9718746e2dc86242e7987",
+  "size": 18031373
 }
