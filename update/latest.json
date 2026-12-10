@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "2.3.3",
+  "version": "2.3.4",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "Music Library has larger categories and results. Swipe vertically anywhere in either list to scroll it independently. Tap a row to select it.",
-  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.3.3/EmberOS-Auto-2.3.3-CM5.zip",
-  "sha256": "8f7e4c97e31299dbba0d1bc14706dc99a2014752d99fbfce506e994373564300",
-  "size": 24883676
+  "notes": "Music Queue scrolls directly with your finger and coasts after a flick. USB library indexing reads additional embedded metadata and retries incomplete cached tags.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.3.4/EmberOS-Auto-2.3.4-CM5.zip",
+  "sha256": "62755106675c4d9623e5d2c7e0b7a21fca5a1a1457fb240bed20e3cc4e8ec1f4",
+  "size": 24898628
 }
