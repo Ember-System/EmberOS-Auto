@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "2.4.3",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "Bluetooth follow-up: library navigation waits for pending requests and recovers explicit busy responses; automatic reconnect requires observed missing-transport evidence. Audio scheduling permissions take effect on the next audio-service start. Audio details can help investigate brief cuts or speed changes. Hardware playback verification is still needed.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.4.3/EmberOS-Auto-2.4.3-CM5.zip",
+  "sha256": "6ea33cc181332cc4fc74dbb1f7f937698c4b8d52f1d2689d2a002c07d8db2cb4",
+  "size": 26126248
+}
