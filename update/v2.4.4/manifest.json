@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "2.4.4",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "Bluetooth library loading: 16-item requests, one inventory decode and fresh same-session cache reuse. The separate iPhone Bluetooth fix targets the BlueZ 5.82-1.1+rpt2 timeout. Actual loading times need checking on the head unit.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.4.4/EmberOS-Auto-2.4.4-CM5.zip",
+  "sha256": "ef49129251f14cfb9a9889be7262243093c732edbe08047d03556ed6c6ec9b0e",
+  "size": 26127672
+}
