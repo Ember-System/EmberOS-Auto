@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "2.5.0",
+  "version": "2.5.1",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "Native EmberAI: offline conversation, approved C3 voice, private or saved chats, explicit memory and signed USB data-pack import. Install the separate signed EmberAI pack once to enable local models. Hardware voice and response-time checks remain required.",
-  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.5.0/EmberOS-Auto-2.5.0-CM5.zip",
-  "sha256": "8d120d33095d2b0c47250e970c11de2105bff6833db666d51efe5bab6c73f04b",
-  "size": 26180881
+  "notes": "GitHub-only EmberAI update. First installation automatically downloads and verifies 5.12 GB of AI assets after restart to finish this update; allow 11 GB free. Progress, pause and resume stay in EmberOS. C3 and all conversation run offline after completion. Physical CM5 checks remain required.",
+  "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/update/v2.5.1/EmberOS-Auto-2.5.1-CM5.zip",
+  "sha256": "d51fe4c8598031fc3ecfcc519f0b54a8cc70808d106437461076f43c01372d7a",
+  "size": 26028908
 }
