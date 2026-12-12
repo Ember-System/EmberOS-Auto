@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "2.5.2",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "EmberAI response update: correct idle unloading, reuse unchanged-file verification, show replies as they form, and measure load/reply/voice stages. Reuses installed 2.5.0 AI models and C3 voice. First installation still obtains the model pack from GitHub. CM5 response-time validation remains required.",
+  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.5.2/EmberOS-Auto-2.5.2-CM5.zip",
+  "sha256": "9c46e2b90510ad119c3a91e3244988253a7676592f7f595774169a16b353e1dd",
+  "size": 26361867
+}
