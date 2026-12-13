@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "2.5.3",
+  "version": "2.5.4",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "EmberAI latency update: compact conversation instructions, prepare the stable prompt locally when EmberAI opens, retain the resident runtime while in use, and expose preparation/reply timing. Reuses installed 2.5.0 models, C3 voice and saved memories. First installation still obtains the model pack from GitHub. CM5 response-time measurement remains required.",
-  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.5.3/EmberOS-Auto-2.5.3-CM5.zip",
-  "sha256": "3b188f595f1a639dcb168f17a83c8064c22d0701d052ffcbd668200121350294",
-  "size": 26894117
+  "notes": "EmberAI spoken-response update: prepare approved C3 speech during reply generation when local memory allows, queue the remaining response after the first sentence, and reuse local speech-worker setup. Playback starts only after the complete response passes validation. Reuses installed 2.5.0 models and saved memories. No AI data-pack reupload. Physical CM5 send-to-voice timing remains to be measured.",
+  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.5.4/EmberOS-Auto-2.5.4-CM5.zip",
+  "sha256": "2e911fb34b9ff00ea95149a6141bfbee0700b9f8f820c4d615d399b6b2f7b0e3",
+  "size": 27486802
 }

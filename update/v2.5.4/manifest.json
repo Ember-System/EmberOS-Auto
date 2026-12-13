@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "2.5.4",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "EmberAI spoken-response update: prepare approved C3 speech during reply generation when local memory allows, queue the remaining response after the first sentence, and reuse local speech-worker setup. Playback starts only after the complete response passes validation. Reuses installed 2.5.0 models and saved memories. No AI data-pack reupload. Physical CM5 send-to-voice timing remains to be measured.",
+  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.5.4/EmberOS-Auto-2.5.4-CM5.zip",
+  "sha256": "2e911fb34b9ff00ea95149a6141bfbee0700b9f8f820c4d615d399b6b2f7b0e3",
+  "size": 27486802
+}
