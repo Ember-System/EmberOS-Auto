@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "2.5.5",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "EmberAI incremental spoken replies: validated completed sentences can play while the language model continues a longer answer. Bounded sentence queue, interruption handling, reusable local speech setup and measured voice-start/generation diagnostics. A rebuilt model worker avoids duplicate mapped weight residency while retaining CPU repacking and the speech memory reserve. Approved C3 voice and existing 2.5.0 model data are reused. Physical CM5 performance and memory use remain to be measured.",
+  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.5.5/EmberOS-Auto-2.5.5-CM5.zip",
+  "sha256": "3e867825ca20bc989a89facc15a37bef56c930681ced82acc472d7fd797e5848",
+  "size": 28103169
+}
