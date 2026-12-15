@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "2.6.1",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "EmberAI speech now prepares natural phrases after streaming or completed text. Sentence and comma gap targets are 2 seconds and 1 second when the next audio is ready; existing waiting is included. Adds Settings > Audio > Microphone with persistent interface/channel selection, compatible input profile activation and a local live meter. Uses installed EmberAI 2.6.0 data and the approved C3 voice. No new AI data release. Physical CM5/Scarlett timing and capture acceptance remain unmeasured.",
+  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.6.1/EmberOS-Auto-2.6.1-CM5.zip",
+  "sha256": "3e9c3afddc97672408ef4085f657e134788d47a152f649b9fd6b57df6cec2a4e",
+  "size": 27810270
+}
