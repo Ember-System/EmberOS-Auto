@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "2.6.0",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "Offline EmberAI companion: smaller Gemma4 E2B model, awake-OS model preparation, resident approved C3 voice, incremental phrase playback, continuous local speech input without a wake word, interruption and audio-focus handling. Requires the matching signed EmberAI 2.6.0 data refresh through GitHub. Physical CM5 latency and cabin recognition have not been measured; the smaller model has a reasoning-quality tradeoff.",
+  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.6.0/EmberOS-Auto-2.6.0-CM5.zip",
+  "sha256": "4730e096ef0453384152acebaba6630bf06455ab1488b33595ddff7f163e3b15",
+  "size": 27065657
+}
