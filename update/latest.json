@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "2.6.3",
+  "version": "2.6.5",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "Ember now stands beside the conversation as a live 3D figure. Drag to turn her, tap twice for her full body. Her mouth follows her real voice. If the display cannot draw her, the conversation page stays as it was. Uses installed EmberAI 2.6.0 data and the approved C3 voice; updates 2.6.0, 2.6.1 and 2.6.2 units. No new AI data release. Physical CM5 speed remains unmeasured.",
-  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.6.3/EmberOS-Auto-2.6.3-CM5.zip",
-  "sha256": "092ab49394f581fbd2da6974741425ee1960bd6a8101f0d85eb5326754d3991e",
-  "size": 47161032
+  "notes": "Ember has a life of her own. She thinks when nobody is talking, forms opinions, likes and dislikes, changes her mind for a good reason and now and then speaks first. She remembers what you tell her, except in a private chat. With internet she reads Wikipedia; your words, name and location are never sent. EmberAI > Her mind shows and deletes what she kept, and switches each of these off. Includes everything from 2.6.4. Updates the EmberAI service to 2.6.5. No new AI data release. Physical CM5 speed remains unmeasured.",
+  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.6.5/EmberOS-Auto-2.6.5-CM5.zip",
+  "sha256": "e02cc944288f93462ac264f9a7e8c5d38f90d2cff9500dd6693c35c9d075cc63",
+  "size": 47753815
 }
