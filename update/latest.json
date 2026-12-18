@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "2.6.8",
+  "version": "2.6.9",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "Ember decides for herself what to do with her time: she follows a subject for days, keeps a diary, picks her clothes, finds songs she likes, has moods with a reason, and asks you things she wants to know. She says hello when you get in. When you ask, she plays, skips and finds music, changes the volume, opens pages and reminds you of things. Her mind page shows what she did, with a switch. Includes everything from 2.6.7. Updates the EmberAI service to 2.6.8. No new AI data release. Credits: Settings > About > Software notices. Physical CM5 speed remains unmeasured.",
-  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.6.8/EmberOS-Auto-2.6.8-CM5.zip",
-  "sha256": "1f19883e641eb1562b486a6e690b50c95fa22d0ac1ef3ef97af0adad25aee40f",
-  "size": 73712851
+  "notes": "Ember hears you out: a pause after her name or after \"and\" no longer ends what you say. Her microphone no longer waits while she thinks by herself, so she hears you from the start. Includes everything from 2.6.8. Updates the EmberAI service to 2.6.9. No new AI data release. Credits: Settings > About > Software notices. Physical CM5 speed remains unmeasured.",
+  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.6.9/EmberOS-Auto-2.6.9-CM5.zip",
+  "sha256": "91f8e2a869907821de232d40f260aa33680b127e048c94a964dba146d9a46da2",
+  "size": 74421322
 }
