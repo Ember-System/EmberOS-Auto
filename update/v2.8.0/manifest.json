@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "2.8.0",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "A new look on every page, with one quiet style from Home to Settings. Climate has its own page, a strip on Home and a pop-up on Maps; it is a simulation and sends nothing to the car. Includes everything from 2.7.1. The EmberAI service stays at 2.7.1. No new AI data release. Credits: Settings > About > Credits and licenses. Physical CM5 speed remains unmeasured.",
+  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.8.0/EmberOS-Auto-2.8.0-CM5.zip",
+  "sha256": "8a1392bdb7214ce9b27f5e56b31acb8a74c85551a49f9c1dcaf5245abd608164",
+  "size": 77228407
+}
