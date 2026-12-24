@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "2.10.2",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "New: Ember Depot can carry Google Play as its own app; it is not part of this update. Settings > Wi-Fi > VPN connects the head unit to your home with Tailscale while you are away. Both are off until you set them up. Includes everything from 2.10.1. The EmberAI service stays at 2.10.1. No new AI data release. Credits: Settings > About > Software notices. Physical CM5 speed remains unmeasured.",
+  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.10.2/EmberOS-Auto-2.10.2-CM5.zip",
+  "sha256": "0a7a3f3d184b88c6be5355ff163e03d87a1093252cdb7eb51e3587821489a8ca",
+  "size": 86081383
+}

@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "ember-runtime",
-  "version": "2.10.1",
+  "version": "2.10.2",
   "architecture": "linux-arm64",
   "min_version": "1.16.0",
-  "notes": "New: Garage with a service book, check engine codes, a drive page, and past drives you can watch again. Fuel log, build sheet, setup sheets, drag strip, lap timer with a ghost lap, black box and health trends. Weather here and on the way. Texts read out loud. Backup to a USB stick. Start and stop with the key. Reverse camera and dash cam. Valet mode, car show mode and a car meet card. Ember calls the corners on your favorite roads, keeps a photo album, remembers your days together and plays car trivia. Every interval, speed and limit is yours to set. An OBD plug is only read. Climate stays a simulation. Includes everything from 2.10.0. Updates the EmberAI service to 2.10.1. No new AI data release. Credits: Settings > About > Software notices. Physical CM5 speed remains unmeasured.",
-  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.10.1/EmberOS-Auto-2.10.1-CM5.zip",
-  "sha256": "6c86d9483bd4dcb260015fa9052e77320c9721da4262be049b668756b0aed255",
-  "size": 86025590
+  "notes": "New: Ember Depot can carry Google Play as its own app; it is not part of this update. Settings > Wi-Fi > VPN connects the head unit to your home with Tailscale while you are away. Both are off until you set them up. Includes everything from 2.10.1. The EmberAI service stays at 2.10.1. No new AI data release. Credits: Settings > About > Software notices. Physical CM5 speed remains unmeasured.",
+  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.10.2/EmberOS-Auto-2.10.2-CM5.zip",
+  "sha256": "0a7a3f3d184b88c6be5355ff163e03d87a1093252cdb7eb51e3587821489a8ca",
+  "size": 86081383
 }
