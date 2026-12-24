@@ -11,6 +11,16 @@
       "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/app-store/canlab-1.0.1.emberapp",
       "sha256": "a1c7a11b7c3bee5f8d420f9a1fb1c5b1866c3386dcdcaa69c1c1ed064288baf3",
       "size": 3242523
+    },
+    {
+      "id": "google-play",
+      "name": "Google Play",
+      "version": "1.0.0",
+      "description": "Apps from Google Play on your screen. Sets itself up the first time: 1 to 2 GB and one restart. Remove it and all of that goes again.",
+      "min_os_version": "2.10.2",
+      "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/app-store/google-play-1.0.0.emberapp",
+      "sha256": "9d760db80490f2426d38461c0860caac7c8e64f93a1fef3c87a37a273de5c90b",
+      "size": 1490645
     }
   ]
 }
