@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "ember-runtime",
+  "version": "2.10.0",
+  "architecture": "linux-arm64",
+  "min_version": "1.16.0",
+  "notes": "Ember has hobbies of her own: she draws in a real sketchbook, reads ten free books, grows plants which need water and looks at the real stars. EmberAI > Her room shows all of it and can be touched. Includes everything from 2.9.0. Updates the EmberAI service to 2.10.0. No new AI data release. Credits: Settings > About > Software notices. Physical CM5 speed remains unmeasured.",
+  "download_url": "https://github.com/Ember-System/EmberOS-Auto/releases/download/emberos-2.10.0/EmberOS-Auto-2.10.0-CM5.zip",
+  "sha256": "81d44cde7f8796dffedf2c30b9728d40b27a6081181f800ddb99b74870309e62",
+  "size": 83108521
+}
