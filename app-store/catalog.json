@@ -15,12 +15,12 @@
     {
       "id": "google-play",
       "name": "Google Play",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Apps from Google Play on your screen. Sets itself up the first time: 1 to 2 GB and one restart. Remove it and all of that goes again.",
       "min_os_version": "2.10.2",
-      "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/app-store/google-play-1.0.0.emberapp",
-      "sha256": "9d760db80490f2426d38461c0860caac7c8e64f93a1fef3c87a37a273de5c90b",
-      "size": 1490645
+      "download_url": "https://raw.githubusercontent.com/Ember-System/EmberOS-Auto/main/app-store/google-play-1.0.1.emberapp",
+      "sha256": "1dfc3f53777afda4066068dc2e71010ae1d4a8ee53104f1f60266a9cbe926ecb",
+      "size": 1498760
     }
   ]
 }
